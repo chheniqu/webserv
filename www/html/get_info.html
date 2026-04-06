@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Enter your information</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            height: 100vh;
+            background: #000;
+            color: #f87171;
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .container {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 2.5rem;
+            width: 100%;
+        }
+
+        @keyframes glow {
+            from { text-shadow: 0 0 10px #f87171; }
+            to   { text-shadow: 0 0 25px #f87171; }
+        }
+
+        .box {
+            border: 1px solid rgba(248,113,113,0.25);
+            padding: 2.5rem 3.5rem;
+            border-radius: 12px;
+            box-shadow: 0 0 25px rgba(248,113,113,0.15);
+            animation: glow 2s ease-in-out infinite alternate;
+        }
+
+        form {
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+            min-width: 260px;
+        }
+
+        label {
+            display: flex;
+            flex-direction: column;
+            font-size: 1.1rem;
+        }
+
+        input {
+            padding: 0.5rem 0.8rem;
+            border-radius: 6px;
+            border: 1px solid rgba(248,113,113,0.25);
+            background: #111;
+            color: #f87171;
+            margin-top: 0.3rem;
+        }
+
+        /* Remove the arrows for the numbr input*/
+        input[type="number"] {
+            -moz-appearance: textfield;
+        }
+
+        input:focus {
+            border: 1px solid #794b4b;
+            outline: none;
+        }
+
+        button {
+            padding: 0.6rem 1.2rem;
+            border-radius: 6px;
+            border: 1px solid rgba(248,113,113,0.25);
+            background: transparent;
+            color: #f87171;
+            cursor: pointer;
+            transition: all 0.2s ease;
+        }
+
+        button:hover {
+            background: rgba(241, 123, 123, 0.1);
+            color: #fff;
+        }
+
+    </style>
+</head>
+<body>
+    <div class="container">
+		<h1>Enter your information</h1>
+        <div class="box">
+            <form action="/cgi-bin/set_cookies.sh" method="get">
+                <label>Name:
+                    <input type="text" name="name" required>
+                </label>
+                <label>Age:
+                    <input type="number" name="age" required>
+                </label>
+                <button type="submit">Send</button>
+            </form>
+        </div>
+    </div>
+</body>
+</html>

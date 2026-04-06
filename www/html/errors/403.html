@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>403 - Access Forbidden</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            height: 100vh;
+            background: #000000;
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+        }
+
+        .container {
+            padding: 2rem;
+        }
+
+        h1 {
+            font-size: 6rem;
+            font-weight: 700;
+            color: #980833;
+            animation: glow 1.5s infinite alternate;
+        }
+
+        h2 {
+            font-size: 2rem;
+            margin-bottom: 1rem;
+            color: #980833;
+			animation: glow 1.5s infinite alternate;
+        }
+
+        p {
+            font-size: 1.2rem;
+            margin-bottom: 2rem;
+            color: #980833;
+        }
+
+        a {
+            text-decoration: none;
+            color: #000000;
+            background: #980833;
+            padding: 0.75rem 1.5rem;
+            border-radius: 6px;
+            font-weight: 600;
+            transition: background 0.2s ease;
+        }
+
+        a:hover {
+            background: #ef4444;
+        }
+
+        @keyframes glow {
+            from { text-shadow: 0 0 5px #980833, 0 0 10px #980833; }
+            to   { text-shadow: 0 0 10px #980833, 0 0 15px #980833; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>403</h1>
+        <h2>Access Forbidden</h2>
+        <p>You do not have the necessary permissions to access this resource.</p>
+        <a href="/cgi-bin/start.sh">Back to Home</a>
+    </div>
+</body>
+</html>

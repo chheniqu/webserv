@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>405 - Method Not Allowed</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            height: 100vh;
+            background: #000000;
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+        }
+
+        .container {
+            padding: 2rem;
+        }
+
+        h1, h2 {
+            color: #f97316;
+            animation: glow 1.5s infinite alternate;
+        }
+
+        h1 {
+            font-size: 6rem;
+            font-weight: 700;
+        }
+
+        h2 {
+            font-size: 2rem;
+            margin-bottom: 1rem;
+        }
+
+        p {
+            font-size: 1.2rem;
+            margin-bottom: 2rem;
+            color: #f97316;
+        }
+
+        a {
+            text-decoration: none;
+            color: #000000;
+            background: #f97316;
+            padding: 0.75rem 1.5rem;
+            border-radius: 6px;
+            font-weight: 600;
+            transition: background 0.2s ease;
+        }
+
+        a:hover {
+            background: #ea580c;
+        }
+
+        @keyframes glow {
+            from { text-shadow: 0 0 5px #f97316, 0 0 10px #f97316; }
+            to   { text-shadow: 0 0 10px #f97316, 0 0 15px #f97316; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>405</h1>
+        <h2>Method Not Allowed</h2>
+        <p>The HTTP method used is not allowed for this resource.</p>
+        <a href="/cgi-bin/start.sh">Back to Home</a>
+    </div>
+</body>
+</html>
